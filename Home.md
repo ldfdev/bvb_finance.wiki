@@ -1,0 +1,33 @@
+Welcome to the bvb_finance wiki!
+
+# bvb_finance App
+Provides information about companies listed on Bucharest Stock Exchange
+It only racks those companies that are part of a use portfolio
+
+## App organization
+It is organized around many endpoints:
+1. /financial_reports
+2. /market_cap
+3. /portfolio
+
+## /financial_reports Endpoint
+Information provided around this endpoint uses a portfolio of companies for which reporting information is extracted from the stock exchange
+See the section about `portfolio_companies.json` on the structure of the portfolio data file
+
+Financial Reports posted on the stock exchange are searched for each company in portfolio based on the following options:
+ - today
+ - this week
+ - this month
+Once an option is chosen and the corresponding *Confirm Choice* button is pressed a table is rendered containing available documents
+All documents in the table can be saved locally, all at once.
+The saving location relative to repository root directory is `portfolio_data/financial_reports`
+[financial_reports_get_reports_buttons](docs/img/financial_reports_get_reports_buttons.png)
+
+Based on the chosen option a confirmation message appears indicating the range based on which financial reports are searched, similar to 
+__You have chosen start date 01.08.2024 00:00:00 & end date 16.08.2024 23:59:59__
+
+On completion the table looks like
+[financial_reports_table_on_completion](docs/img/financial_reports_table_on_completion.png)
+Table can be sorted on each column
+[table_sortable_columns](docs/img/table_sortable_columns.png)
+Its content can also be saved as csv from the top left *Export* button
