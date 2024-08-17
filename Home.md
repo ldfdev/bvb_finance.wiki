@@ -32,3 +32,8 @@ On completion the table looks like
 Table can be sorted on each column
 [[https://github.com/ldfdev/bvb_finance/blob/main/docs/img/table_sortable_columns.png|alt=table_sortable_columns]]
 Its content can also be saved as csv from the top left *Export* button
+
+Finally a Calendar of future financial reports is available for the companies in portfolio
+[[https://github.com/ldfdev/bvb_finance/blob/main/docs/img/calendar_table.png|alt=calendar_table]]
+
+By default calendar table is sorted by date and ticker
